@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ===== SEO PRIMARY ===== -->
+  <title>PhongMenly AI – Kiếm Tiền Từ AI | Affiliate x AI | Tự Do Tài Chính</title>
+  <meta name="description" content="Hệ thống Affiliate x AI giúp bạn kiếm thu nhập thụ động 24/7. 10,000+ học viên đã thành công. Nhận ngay Combo 5 Chìa Khóa Tự Do – Hoàn toàn miễn phí." />
+  <meta name="keywords" content="affiliate AI, kiếm tiền từ AI, tự do tài chính, AI agent, Phong Menly, khóa học AI, thu nhập thụ động" />
+  <meta name="author" content="Phong Menly AI" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://phongmenlyai.com/" />
+
+  <!-- ===== OPEN GRAPH (Facebook / Zalo share) ===== -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://phongmenlyai.com/" />
+  <meta property="og:title"       content="PhongMenly AI – Kiếm Tiền Từ AI | Affiliate x AI" />
+  <meta property="og:description" content="5 Cánh Cửa Định Mệnh – Làm Chủ Hệ Thống Affiliate x AI – Mở Ra Cánh Cửa Tự Do. 10,000+ học viên. Nhận Combo miễn phí ngay hôm nay!" />
+  <meta property="og:image"       content="https://phongmenlyai.com/assets/og-cover.jpg" />
+  <meta property="og:image:width"  content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale"      content="vi_VN" />
+  <meta property="og:site_name"   content="PhongMenly AI" />
+
+  <!-- ===== TWITTER CARD ===== -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="PhongMenly AI – Kiếm Tiền Từ AI | Affiliate x AI" />
+  <meta name="twitter:description" content="Hệ thống Affiliate x AI giúp 10,000+ người Việt đạt tự do tài chính. Nhận Combo 5 Chìa Khóa miễn phí!" />
+  <meta name="twitter:image"       content="https://phongmenlyai.com/assets/og-cover.jpg" />
+
+  <!-- ===== FAVICON (SVG inline – không cần file) ===== -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23040c1e'/><rect x='4' y='4' width='56' height='56' rx='11' fill='none' stroke='%2300d4ff' stroke-width='2' opacity='.4'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter,sans-serif' font-weight='900' font-size='28' fill='%2300d4ff'>AI</text></svg>" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23040c1e'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter,sans-serif' font-weight='900' font-size='28' fill='%2300d4ff'>AI</text></svg>" />
+
+  <!-- ===== THEME COLOR (mobile browser bar) ===== -->
+  <meta name="theme-color" content="#040c1e" />
+
+  <!-- ===== STRUCTURED DATA (Google Rich Results) ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "PhongMenly AI",
+    "url": "https://phongmenlyai.com",
+    "logo": "https://phongmenlyai.com/assets/logo.png",
+    "description": "Hệ thống Affiliate x AI giúp người Việt đạt tự do tài chính",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+84-901-234-567",
+      "contactType": "customer service",
+      "availableLanguage": "Vietnamese"
+    },
+    "sameAs": [
+      "https://facebook.com/phongmenlyai",
+      "https://youtube.com/@phongmenly",
+      "https://tiktok.com/@phongmenly"
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Dancing+Script:wght@700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ===== ANNOUNCEMENT BAR ===== -->
+<div class="announcement-bar">
+  <div class="announcement-inner">
+    <span class="announcement-dot"></span>
+    <strong>MẬT MÃ TỰ DO</strong>&nbsp;Tặng Combo 5 chìa khóa
+    <span class="announcement-dot"></span>
+    <span class="countdown-label">Kết thúc sau:</span>
+    <div class="countdown" id="countdown">
+      <div class="cd-block"><span id="cd-days">02</span><small>ngày</small></div>
+      <span class="cd-sep">:</span>
+      <div class="cd-block"><span id="cd-hours">23</span><small>giờ</small></div>
+      <span class="cd-sep">:</span>
+      <div class="cd-block"><span id="cd-mins">59</span><small>phút</small></div>
+      <span class="cd-sep">:</span>
+      <div class="cd-block"><span id="cd-secs">43</span><small>giây</small></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="#" class="logo">Phong <em>Menly</em></a>
+
+    <button class="hamburger" id="hamburger" aria-label="menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#academy">Học Viện</a></li>
+      <li><a href="#products">Sản Phẩm</a></li>
+      <li><a href="#partners">Đối Tác</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="vi">VI</button>
+        <span>|</span>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <a href="#register" class="btn btn-primary">Đăng ký / Đăng nhập</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="container hero-inner">
+    <div class="hero-tag">
+      <span class="tag-pill">MẬT MÃ TỰ DO</span>
+      <span class="tag-pill tag-pill--outline">Affiliate x AI</span>
+    </div>
+
+    <h1 class="hero-title">
+      5 Cánh Cửa <span class="highlight-gold">Định Mệnh</span><br />
+      Làm Chủ Hệ Thống <span class="highlight-orange">Affiliate x AI</span><br />
+      Mở Ra <span class="highlight-gold">Cánh Cửa Tự Do</span>
+    </h1>
+
+    <div class="hero-topics">
+      <span>Affiliate AI</span>
+      <span class="dot">•</span>
+      <span>AI Agent</span>
+      <span class="dot">•</span>
+      <span>Ứng Dụng AI Trong Kinh Doanh</span>
+    </div>
+
+    <p class="hero-subtitle">
+      Hệ thống kiếm thu nhập thụ động <strong>hoạt động 24/7</strong> ngay cả khi bạn ngủ.<br />
+      Không cần kinh nghiệm – Không cần vốn lớn – Chỉ cần đúng hệ thống.
+    </p>
+
+    <div class="hero-cta">
+      <a href="#register" class="btn btn-primary btn-lg pulse">Nhận Ngay Combo Miễn Phí</a>
+      <a href="#doors" class="btn btn-ghost btn-lg">Khám Phá 5 Cánh Cửa ↓</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat"><strong>10,000+</strong><span>Học viên</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><strong>5 tỷ+</strong><span>Doanh thu affiliate</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><strong>98%</strong><span>Hài lòng</span></div>
+    </div>
+
+    <div class="hero-books">
+      <div class="book book-left">
+        <img src="assets/book-left.png" alt="Mật Mã Tự Do" onerror="this.style.display='none';this.parentElement.classList.add('book-placeholder')" />
+        <div class="book-fallback">
+          <div class="bf-spine">MẬT MÃ<br/>TỰ DO</div>
+          <div class="bf-cover">
+            <p class="bf-sub">AFFILIATE · AI</p>
+            <p class="bf-title">MẬT MÃ TỰ DO</p>
+            <p class="bf-author">Phong Menly</p>
+          </div>
+        </div>
+      </div>
+      <div class="book book-center">
+        <div class="book-fallback book-fallback--center">
+          <div class="bf-spine">MẬT MÃ<br/>TỰ DO</div>
+          <div class="bf-cover">
+            <p class="bf-sub">AFFILIATE · AI</p>
+            <p class="bf-title">MẬT MÃ TỰ DO</p>
+            <div class="bf-stack">
+              <div class="bf-stack-item" style="background:#c0392b"></div>
+              <div class="bf-stack-item" style="background:#e67e22"></div>
+              <div class="bf-stack-item" style="background:#27ae60"></div>
+            </div>
+            <p class="bf-author">Phong Menly</p>
+          </div>
+        </div>
+      </div>
+      <div class="book book-right">
+        <div class="book-fallback book-fallback--dark">
+          <div class="bf-spine">MẬT MÃ<br/>TỰ DO</div>
+          <div class="bf-cover">
+            <p class="bf-quote">"Bạn đang sống...<br/>hay chỉ đang tồn tại?"</p>
+            <p class="bf-author">Phong Menly</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</section>
+
+<!-- ===== AI FEATURES INFO BOXES ===== -->
+<section class="ai-info">
+  <div class="container ai-info-grid">
+    <div class="ai-box">
+      <div class="ai-box-header">
+        <div class="ai-box-icon">💰</div>
+        <strong>KIẾM TIỀN TỪ AI</strong>
+      </div>
+      <ul>
+        <li><span class="ai-li-icon">$</span> Tạo thu nhập với AI</li>
+        <li><span class="ai-li-icon">⚙</span> AI Automation</li>
+        <li><span class="ai-li-icon">📊</span> Xây dựng hệ thống kiếm tiền</li>
+        <li><span class="ai-li-icon">🤖</span> AI Agent</li>
+      </ul>
+    </div>
+
+    <div class="ai-box ai-box--center">
+      <div class="ai-center-badge">
+        <span class="ai-chip">AI</span>
+        <p class="ai-quote">"AI không thay thế bạn — nhưng người biết dùng AI sẽ thay thế bạn"</p>
+      </div>
+      <div class="ai-bottom-icons">
+        <div class="ai-bottom-item"><div class="abi-icon">📚</div><span>Kiến Thức Thực Chiến</span></div>
+        <div class="ai-bottom-item"><div class="abi-icon">👥</div><span>Cộng Đồng Chất Lượng</span></div>
+        <div class="ai-bottom-item"><div class="abi-icon">🤖</div><span>Công Cụ AI Mới Nhất</span></div>
+        <div class="ai-bottom-item"><div class="abi-icon">🎧</div><span>Hỗ Trợ 24/7</span></div>
+        <div class="ai-bottom-item"><div class="abi-icon">∞</div><span>Thu Nhập Không Giới Hạn</span></div>
+      </div>
+    </div>
+
+    <div class="ai-box">
+      <div class="ai-box-header">
+        <div class="ai-box-icon">🔗</div>
+        <strong>AFFILIATE AI</strong>
+      </div>
+      <ul>
+        <li><span class="ai-li-icon">🛒</span> Chọn sản phẩm AI hot</li>
+        <li><span class="ai-li-icon">💬</span> Review bằng AI</li>
+        <li><span class="ai-li-icon">✏</span> Tạo content bằng AI</li>
+        <li><span class="ai-li-icon">🎯</span> Chốt sale tự động</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ai-business-strip">
+    <div class="container">
+      <div class="abs-header"><strong>AI TRONG KINH DOANH</strong></div>
+      <div class="abs-list">
+        <div class="abs-item"><span>📢</span> Marketing</div>
+        <div class="abs-item"><span>📄</span> Content</div>
+        <div class="abs-item"><span>💬</span> Chăm sóc khách hàng</div>
+        <div class="abs-item"><span>🛒</span> Bán hàng</div>
+        <div class="abs-item"><span>📊</span> Phân tích dữ liệu</div>
+        <div class="abs-item"><span>🏢</span> Quản lý doanh nghiệp</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRUST BAR ===== -->
+<section class="trust-bar">
+  <div class="container trust-inner">
+    <span class="trust-label">Xuất hiện trên:</span>
+    <div class="trust-logos">
+      <div class="trust-logo">VietnamNet</div>
+      <div class="trust-logo">CafeF</div>
+      <div class="trust-logo">Kenh14</div>
+      <div class="trust-logo">24H</div>
+      <div class="trust-logo">Forbes VN</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 5 DOORS ===== -->
+<section class="doors" id="doors">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-tag">HỆ THỐNG</p>
+      <h2>5 Cánh Cửa <span class="highlight-gold">Định Mệnh</span></h2>
+      <p class="section-desc">Mỗi cánh cửa là một bước đột phá đưa bạn đến tự do tài chính thực sự</p>
+    </div>
+
+    <div class="doors-grid">
+      <div class="door-card" data-delay="0">
+        <div class="door-num">01</div>
+        <div class="door-icon">🧠</div>
+        <h3>Tư Duy Đúng</h3>
+        <p>Reset lại toàn bộ tư duy về tiền bạc, thời gian và sự tự do. Đây là nền tảng của mọi thành công.</p>
+        <div class="door-tag">Mindset</div>
+      </div>
+      <div class="door-card" data-delay="100">
+        <div class="door-num">02</div>
+        <div class="door-icon">🤖</div>
+        <h3>AI Làm Việc Thay Bạn</h3>
+        <p>Ứng dụng AI vào toàn bộ quy trình: tạo nội dung, nghiên cứu thị trường, tối ưu chuyển đổi.</p>
+        <div class="door-tag">AI Tools</div>
+      </div>
+      <div class="door-card door-card--featured" data-delay="200">
+        <div class="door-badge">HOT</div>
+        <div class="door-num">03</div>
+        <div class="door-icon">🔗</div>
+        <h3>Hệ Thống Affiliate</h3>
+        <p>Xây dựng mạng lưới affiliate tự động tạo ra thu nhập thụ động 24/7 không cần giám sát.</p>
+        <div class="door-tag">Core System</div>
+      </div>
+      <div class="door-card" data-delay="300">
+        <div class="door-num">04</div>
+        <div class="door-icon">📈</div>
+        <h3>Scale Không Giới Hạn</h3>
+        <p>Nhân bản hệ thống, mở rộng thị trường, kéo dài chuỗi giá trị để tăng trưởng theo cấp số nhân.</p>
+        <div class="door-tag">Growth</div>
+      </div>
+      <div class="door-card" data-delay="400">
+        <div class="door-num">05</div>
+        <div class="door-icon">🏆</div>
+        <h3>Cộng Đồng Tự Do</h3>
+        <p>Gia nhập cộng đồng 10,000+ người cùng chí hướng, hỗ trợ và cùng nhau phát triển.</p>
+        <div class="door-tag">Community</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT / STORY ===== -->
+<section class="about" id="about">
+  <div class="container about-inner">
+    <div class="about-visual">
+      <div class="about-img-wrap">
+        <div class="about-img-placeholder">
+          <div class="avatar-circle">PM</div>
+          <div class="avatar-glow"></div>
+        </div>
+        <div class="about-badge-1">
+          <strong>5 năm</strong>
+          <span>Kinh nghiệm</span>
+        </div>
+        <div class="about-badge-2">
+          <strong>5 tỷ+</strong>
+          <span>Doanh số</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-content">
+      <p class="section-tag">CÂU CHUYỆN</p>
+      <h2>Từ <span class="highlight-gold">0 đồng</span> đến<br/><span class="highlight-orange">Tự Do Tài Chính</span></h2>
+      <p>Tôi từng là một người bình thường không có vốn, không có kinh nghiệm marketing, không biết gì về AI. Nhưng chỉ sau 18 tháng áp dụng hệ thống này, tôi đã tạo ra nguồn thu nhập thụ động đủ sống mà không cần làm việc 8 tiếng mỗi ngày.</p>
+      <p>Cuốn sách <strong>"Mật Mã Tự Do"</strong> là toàn bộ hành trình, bí quyết và hệ thống mà tôi đã đúc kết sau hàng nghìn giờ thử nghiệm và tối ưu.</p>
+      <ul class="about-list">
+        <li>✅ Hệ thống đã được kiểm chứng bởi 10,000+ học viên</li>
+        <li>✅ Không cần kinh nghiệm marketing trước đó</li>
+        <li>✅ Áp dụng được ngay từ ngày đầu tiên</li>
+        <li>✅ Hỗ trợ 1-1 trong 30 ngày đầu</li>
+      </ul>
+      <a href="#register" class="btn btn-primary">Bắt Đầu Hành Trình Của Bạn</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ACADEMY ===== -->
+<section class="academy" id="academy">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-tag">HỌC VIỆN</p>
+      <h2>Khóa Học <span class="highlight-gold">Hệ Thống</span></h2>
+      <p class="section-desc">Từng bước xây dựng hệ thống thu nhập thụ động của riêng bạn</p>
+    </div>
+
+    <div class="courses-grid">
+      <div class="course-card">
+        <div class="course-badge course-badge--free">MIỄN PHÍ</div>
+        <div class="course-icon">📖</div>
+        <h3>Mật Mã Tự Do – Ebook</h3>
+        <p>Combo 5 chìa khóa mở cánh cửa tự do tài chính. Tặng hoàn toàn miễn phí.</p>
+        <ul>
+          <li>5 chương chiến lược</li>
+          <li>30+ case study thực tế</li>
+          <li>Template affiliate sẵn dùng</li>
+        </ul>
+        <a href="#register" class="btn btn-outline">Nhận Miễn Phí</a>
+      </div>
+
+      <div class="course-card course-card--featured">
+        <div class="course-badge course-badge--hot">PHỔ BIẾN NHẤT</div>
+        <div class="course-icon">🚀</div>
+        <h3>Affiliate x AI Pro</h3>
+        <p>Khóa học đầy đủ nhất về xây dựng hệ thống affiliate với sức mạnh AI.</p>
+        <ul>
+          <li>50+ video bài học</li>
+          <li>Cộng đồng riêng tư</li>
+          <li>Mentoring 1-1</li>
+          <li>Cập nhật trọn đời</li>
+        </ul>
+        <div class="course-price">
+          <span class="price-old">5,000,000₫</span>
+          <span class="price-new">2,490,000₫</span>
+        </div>
+        <a href="#register" class="btn btn-primary">Đăng Ký Ngay</a>
+      </div>
+
+      <div class="course-card">
+        <div class="course-badge course-badge--new">MỚI</div>
+        <div class="course-icon">🤖</div>
+        <h3>AI Marketing Mastery</h3>
+        <p>Thành thạo các công cụ AI để tạo nội dung, chạy quảng cáo và tối ưu chuyển đổi.</p>
+        <ul>
+          <li>ChatGPT, Claude, Gemini</li>
+          <li>AI-powered ads</li>
+          <li>Auto content pipeline</li>
+        </ul>
+        <div class="course-price">
+          <span class="price-new">1,490,000₫</span>
+        </div>
+        <a href="#register" class="btn btn-outline">Xem Chi Tiết</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRODUCTS ===== -->
+<section class="products" id="products">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-tag">SẢN PHẨM</p>
+      <h2>Bộ Công Cụ <span class="highlight-gold">Tự Do</span></h2>
+      <p class="section-desc">Tất cả những gì bạn cần để bắt đầu và scale hệ thống affiliate</p>
+    </div>
+
+    <div class="products-grid">
+      <div class="product-item">
+        <div class="product-icon">📚</div>
+        <h4>Thư Viện Tài Nguyên</h4>
+        <p>500+ template, script, và tài nguyên affiliate sẵn dùng ngay.</p>
+      </div>
+      <div class="product-item">
+        <div class="product-icon">🎯</div>
+        <h4>Affiliate Tracker</h4>
+        <p>Dashboard theo dõi doanh thu, click, conversion theo thời gian thực.</p>
+      </div>
+      <div class="product-item">
+        <div class="product-icon">🤖</div>
+        <h4>AI Content Studio</h4>
+        <p>Tạo content marketing chất lượng cao chỉ trong vài phút với AI.</p>
+      </div>
+      <div class="product-item">
+        <div class="product-icon">📧</div>
+        <h4>Email Sequence Builder</h4>
+        <p>Chuỗi email nurture tự động chuyển đổi subscriber thành khách mua.</p>
+      </div>
+      <div class="product-item">
+        <div class="product-icon">📊</div>
+        <h4>Market Research Tool</h4>
+        <p>Tìm kiếm sản phẩm affiliate hot, phân tích đối thủ và xu hướng thị trường.</p>
+      </div>
+      <div class="product-item">
+        <div class="product-icon">🌐</div>
+        <h4>Landing Page Builder</h4>
+        <p>Xây dựng landing page chuyển đổi cao không cần biết code.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-tag">THÀNH CÔNG</p>
+      <h2>Học Viên <span class="highlight-gold">Nói Gì</span></h2>
+    </div>
+
+    <div class="testimonials-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Sau 3 tháng áp dụng hệ thống, tôi đã có thu nhập thụ động 30 triệu/tháng từ affiliate mà không cần bán hàng trực tiếp."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">NT</div>
+          <div>
+            <strong>Nguyễn Thành</strong>
+            <span>Nhân viên văn phòng → Affiliate Marketer</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card testi-card--featured">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Trước đây tôi không biết AI là gì. Sau khóa học, tôi đã dùng AI để tự động hoá toàn bộ quy trình và scale lên 100 triệu/tháng."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">LH</div>
+          <div>
+            <strong>Lê Hương</strong>
+            <span>Giáo viên → Digital Entrepreneur</span>
+          </div>
+        </div>
+        <div class="testi-result">+100 triệu/tháng</div>
+      </div>
+
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Hệ thống rõ ràng, có thể áp dụng ngay. Chỉ sau 6 tuần tôi đã thu hồi vốn và bắt đầu có lãi."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">PD</div>
+          <div>
+            <strong>Phạm Dũng</strong>
+            <span>Sinh viên → Part-time Affiliate</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonials-more">
+      <div class="testi-mini">
+        <div class="testi-mini-avatar">MH</div>
+        <div><strong>Mai Hà</strong> – 45 triệu/tháng</div>
+      </div>
+      <div class="testi-mini">
+        <div class="testi-mini-avatar">VL</div>
+        <div><strong>Văn Long</strong> – 80 triệu/tháng</div>
+      </div>
+      <div class="testi-mini">
+        <div class="testi-mini-avatar">TK</div>
+        <div><strong>Thu Kiều</strong> – 25 triệu/tháng</div>
+      </div>
+      <div class="testi-mini">
+        <div class="testi-mini-avatar">QM</div>
+        <div><strong>Quang Minh</strong> – 150 triệu/tháng</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PARTNERS ===== -->
+<section class="partners" id="partners">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-tag">ĐỐI TÁC</p>
+      <h2>Nền Tảng <span class="highlight-gold">Liên Kết</span></h2>
+      <p class="section-desc">Hệ thống affiliate hoạt động trên các nền tảng uy tín hàng đầu</p>
+    </div>
+
+    <div class="partners-grid">
+      <div class="partner-logo">Accesstrade</div>
+      <div class="partner-logo">Civi</div>
+      <div class="partner-logo">Ecomobi</div>
+      <div class="partner-logo">Lazada</div>
+      <div class="partner-logo">Shopee</div>
+      <div class="partner-logo">Tiki</div>
+      <div class="partner-logo">TikTok Shop</div>
+      <div class="partner-logo">Sendo</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-tag">HỎI ĐÁP</p>
+      <h2>Câu Hỏi <span class="highlight-gold">Thường Gặp</span></h2>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Tôi không có kinh nghiệm marketing có học được không?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          <p>Hoàn toàn có thể! Hệ thống được thiết kế từ con số 0. Chúng tôi đã có hàng nghìn học viên không có background marketing và vẫn thành công sau 30-90 ngày đầu tiên.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Cần vốn bao nhiêu để bắt đầu?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          <p>Bạn có thể bắt đầu với 0 đồng vốn marketing bằng cách sử dụng các kênh free traffic (SEO, TikTok organic, Facebook organic). Khi có thu nhập mới scale lên paid traffic.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Mất bao lâu để thấy kết quả đầu tiên?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          <p>Tuỳ thuộc vào mức độ cam kết. Nhiều học viên có hoa hồng đầu tiên trong tuần 1-2. Trung bình 30-60 ngày để có thu nhập ổn định. 90 ngày để scale lên mức thu nhập thụ động đáng kể.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          AI giúp gì trong hệ thống này?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          <p>AI giúp tự động hoá: tạo content marketing, nghiên cứu từ khoá, viết email sequence, tối ưu landing page, phân tích đối thủ. Điều này tiết kiệm 80% thời gian so với làm thủ công.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Tôi có được hỗ trợ sau khi mua không?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          <p>Có! Bạn sẽ được vào group hỗ trợ riêng tư, có mentor 1-1 trong 30 ngày đầu và được cập nhật tài liệu miễn phí trọn đời khi có phiên bản mới.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA REGISTER ===== -->
+<section class="cta-section" id="register">
+  <div class="cta-bg"></div>
+  <div class="container cta-inner">
+    <div class="cta-content">
+      <p class="section-tag">HÀNH ĐỘNG NGAY</p>
+      <h2>Nhận Ngay <span class="highlight-gold">Combo 5 Chìa Khóa</span><br/>Hoàn Toàn Miễn Phí</h2>
+      <p>Đăng ký ngay hôm nay để nhận bộ Ebook "Mật Mã Tự Do" và 5 chìa khóa tự do tài chính.</p>
+
+      <form class="register-form" id="register-form" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <input type="text" placeholder="Họ và tên của bạn" required />
+          <input type="email" placeholder="Email của bạn" required />
+        </div>
+        <input type="tel" placeholder="Số điện thoại (để nhận hỗ trợ 1-1)" />
+        <button type="submit" class="btn btn-primary btn-lg btn-block pulse">
+          Nhận Ngay Miễn Phí →
+        </button>
+        <p class="form-note">🔒 Thông tin của bạn được bảo mật tuyệt đối. Không spam.</p>
+      </form>
+    </div>
+
+    <div class="cta-visual">
+      <div class="cta-book-stack">
+        <div class="cbs-book" style="--r:-8deg; --c:#1a1a2e">
+          <span>MẬT MÃ TỰ DO</span>
+        </div>
+        <div class="cbs-book" style="--r:0deg; --c:#16213e">
+          <span>AFFILIATE x AI</span>
+        </div>
+        <div class="cbs-book" style="--r:6deg; --c:#0f3460">
+          <span>5 CHÌA KHÓA</span>
+        </div>
+      </div>
+      <div class="cta-guarantee">
+        <div class="guarantee-icon">🛡️</div>
+        <div>
+          <strong>Cam Kết Hoàn Tiền</strong>
+          <span>30 ngày nếu không hài lòng</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA BOTTOM BAR ===== -->
+<div class="cta-bottom-bar">
+  <div class="container">
+    <h3>BẮT ĐẦU HÀNH TRÌNH CỦA BẠN NGAY HÔM NAY!</h3>
+    <p>HỌC – ỨNG DỤNG – KIẾM TIỀN – TỰ DO TÀI CHÍNH</p>
+    <div style="display:flex;align-items:center;justify-content:center;gap:16px;margin-top:24px;flex-wrap:wrap;">
+      <a href="#register" class="btn btn-ghost">📚 Học AI Thực Chiến</a>
+      <a href="#register" class="btn btn-ghost">👥 Cộng Đồng AI Chất Lượng</a>
+      <a href="#register" class="btn btn-primary pulse" style="font-size:18px;padding:16px 44px;">THAM GIA NGAY</a>
+      <a href="#academy" class="btn btn-ghost">🔗 Affiliate AI</a>
+      <a href="#academy" class="btn btn-ghost">🤖 AI Agent</a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="#" class="logo">Phong <em>Menly</em></a>
+      <p>Hệ thống Affiliate x AI giúp hàng ngàn người Việt đạt tự do tài chính.</p>
+      <div class="social-links">
+        <a href="#" class="social-btn" title="Facebook">f</a>
+        <a href="#" class="social-btn" title="YouTube">▶</a>
+        <a href="#" class="social-btn" title="TikTok">♪</a>
+        <a href="#" class="social-btn" title="Telegram">✈</a>
+      </div>
+    </div>
+
+    <div class="footer-links">
+      <h4>Học Viện</h4>
+      <ul>
+        <li><a href="#academy">Khóa học Pro</a></li>
+        <li><a href="#academy">AI Marketing</a></li>
+        <li><a href="#products">Tài nguyên</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <h4>Công Ty</h4>
+      <ul>
+        <li><a href="#about">Về chúng tôi</a></li>
+        <li><a href="#partners">Đối tác</a></li>
+        <li><a href="#">Chính sách bảo mật</a></li>
+        <li><a href="#">Điều khoản dịch vụ</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Liên Hệ</h4>
+      <p>📧 hello@phongmenlyai.com</p>
+      <p>📱 Zalo: 0901 234 567</p>
+      <p>🏢 TP. Hồ Chí Minh, Việt Nam</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Phong Menly AI. All rights reserved.</p>
+    <p>Giấy phép kinh doanh: 0123456789 – Sở KH&ĐT TP.HCM</p>
+  </div>
+</footer>
+
+<!-- ===== SUCCESS MODAL ===== -->
+<div class="modal" id="success-modal">
+  <div class="modal-overlay" onclick="closeModal()"></div>
+  <div class="modal-box">
+    <div class="modal-icon">🎉</div>
+    <h3>Đăng Ký Thành Công!</h3>
+    <p>Kiểm tra email của bạn để nhận Combo 5 Chìa Khóa Tự Do.</p>
+    <button class="btn btn-primary" onclick="closeModal()">Tuyệt Vời!</button>
+  </div>
+</div>
+
+<!-- ===== BACK TO TOP ===== -->
+<button class="back-to-top" id="back-to-top" onclick="scrollToTop()" title="Về đầu trang">↑</button>
+
+<!-- ===== FLOATING CONTACT BUTTONS ===== -->
+<div class="float-contact" id="float-contact">
+  <!-- Toggle button -->
+  <button class="float-toggle" id="float-toggle" onclick="toggleFloat()" title="Liên hệ">
+    <span class="float-toggle-icon">💬</span>
+    <span class="float-toggle-close">✕</span>
+  </button>
+
+  <!-- Contact options -->
+  <div class="float-menu" id="float-menu">
+    <a href="https://zalo.me/0901234567" target="_blank" rel="noopener" class="float-btn float-btn--zalo" title="Chat Zalo">
+      <div class="float-btn-icon">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="26" height="26">
+          <rect width="48" height="48" rx="12" fill="#0068FF"/>
+          <path d="M24 8C15.163 8 8 14.716 8 23C8 27.5 10.1 31.55 13.5 34.3L12.5 40L18.3 37.3C20 37.75 21.95 38 24 38C32.837 38 40 31.284 40 23C40 14.716 32.837 8 24 8Z" fill="white"/>
+          <text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="14" fill="#0068FF">Z</text>
+        </svg>
+      </div>
+      <span>Chat Zalo</span>
+    </a>
+
+    <a href="https://m.me/phongmenlyai" target="_blank" rel="noopener" class="float-btn float-btn--messenger" title="Chat Messenger">
+      <div class="float-btn-icon">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="26" height="26">
+          <rect width="48" height="48" rx="12" fill="url(#mg)"/>
+          <defs>
+            <linearGradient id="mg" x1="0" y1="0" x2="48" y2="48">
+              <stop offset="0%" stop-color="#00C6FF"/>
+              <stop offset="100%" stop-color="#9b59b6"/>
+            </linearGradient>
+          </defs>
+          <path d="M24 8C15.163 8 8 14.6 8 22.7C8 27.3 10.2 31.4 13.8 34.1V40L19.5 37C21 37.4 22.5 37.6 24 37.6C32.837 37.6 40 31 40 22.7C40 14.6 32.837 8 24 8Z" fill="white"/>
+          <path d="M14 26L20 19.5L24.5 23.5L31 19.5L25 26L20.5 22L14 26Z" fill="url(#mg2)"/>
+          <defs>
+            <linearGradient id="mg2" x1="14" y1="26" x2="31" y2="19.5">
+              <stop offset="0%" stop-color="#00C6FF"/>
+              <stop offset="100%" stop-color="#9b59b6"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <span>Messenger</span>
+    </a>
+
+    <a href="tel:0901234567" class="float-btn float-btn--phone" title="Gọi ngay">
+      <div class="float-btn-icon">📞</div>
+      <span>0901 234 567</span>
+    </a>
+  </div>
+
+  <!-- Hotline label (always visible) -->
+  <div class="float-hotline" id="float-hotline">
+    <span>Hỗ trợ 24/7</span>
+  </div>
+</div>
+
+<!-- ===== PAGE LOADER ===== -->
+<div class="page-loader" id="page-loader">
+  <div class="loader-inner">
+    <div class="loader-logo">Phong <em>Menly</em></div>
+    <div class="loader-bar"><div class="loader-fill" id="loader-fill"></div></div>
+    <div class="loader-text">Đang tải...</div>
+  </div>
+  <div class="loader-rings">
+    <div class="lr lr1"></div>
+    <div class="lr lr2"></div>
+    <div class="lr lr3"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
